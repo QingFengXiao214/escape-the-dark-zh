@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>最后生还者 · 逃离黑暗</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" id="brand" type="button"><span class="brand-mark" aria-hidden="true"></span><span>最后生还者<span class="brand-sub">逃离黑暗</span></span></button>
+      <nav id="nav" aria-label="游戏菜单"></nav>
+    </div>
+  </header>
+  <main id="app"></main>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div id="dialog-inner"></div>
+  </dialog>
+  <input id="save-file" type="file" accept="application/json,.json" hidden>
+  <noscript>请启用浏览器的 JavaScript 后再打开游戏。</noscript>
+  <script src="artwork.js"></script>
+  <script src="content.js"></script>
+  <script src="rules.js"></script>
+  <script src="combat.js"></script>
+  <script src="tutorial.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
